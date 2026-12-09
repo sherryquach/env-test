@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "DDG-TEST SQL Server via Cloud9QL",
+      "identifier": "eLFwlFq",
+      "injectStreamTime": false,
+      "metaHash": 1111119390,
+      "metadataConfig": "{\"timeGrainDefault\":\"month\",\"fields\":[{\"fieldName\":\"period\",\"fieldType\":\"java.util.Date\",\"ntz\":false},{\"fieldName\":\"sends\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:UJFG1jm}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

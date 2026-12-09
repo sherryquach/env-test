@@ -1,0 +1,65 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "eLFwlFq",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "sends"
+    },
+    {
+      "chartUrl": "eLFwlFq",
+      "dashboardIdentifier": null,
+      "property": "chart.series.type",
+      "value": "time"
+    },
+    {
+      "chartUrl": "eLFwlFq",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "area"
+    },
+    {
+      "chartUrl": "eLFwlFq",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "period"
+    },
+    {
+      "chartUrl": "eLFwlFq",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.order",
+      "value": "1"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "DDG-TEST SQL Server via Cloud9QL",
+      "datasetId": "${ref:dataset:eLFwlFq}",
+      "description": null,
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "period",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          },
+          {
+            "fieldName": "sends",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "eLFwlFq",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}

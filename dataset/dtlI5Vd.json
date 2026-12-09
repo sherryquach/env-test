@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "Close Day Test",
+      "identifier": "dtlI5Vd",
+      "injectStreamTime": false,
+      "metaHash": -2028643150,
+      "metadataConfig": "{\"macroFields\":[{\"fieldName\":\"CloseDay\",\"fieldType\":\"java.util.Date\",\"ntz\":false},{\"fieldName\":\"$c9_storeFilters$\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"$c9_posEmpFilters$\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"$c9_termFilters$\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"$c9_shiftIdFilter$\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"$c9_sectionFilters$\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"$c9_specialUseMode$\",\"fieldType\":\"java.lang.String\",\"ntz\":false}],\"timeGrainDefault\":\"date\",\"fields\":[{\"fieldName\":\"#Trans\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"ClosePeriod\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Closer\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Date\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Department\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Discounts\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"GrossSales\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"GrossSales+Taxes\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"NetSales\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"Store\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Taxes\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"Time Closed\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"Voids\",\"fieldType\":\"java.lang.Double\",\"ntz\":false},{\"fieldName\":\"zCounter\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"zTotal\",\"fieldType\":\"java.lang.Double\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:YZjdKUx}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

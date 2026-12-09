@@ -1,0 +1,42 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "YjLMtrV",
+      "queryStrId": "6mq8LaI"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:anyp5W}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "DDG-TEST SQL Server",
+      "identifier": "YjLMtrV",
+      "inUse": true,
+      "jsonConfig": {
+        "datasourceId": "${ref:datasource:anyp5W}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000
+        },
+        "entityName": "DDG-TEST SQL Server",
+        "queryStr": "select $c9_sys_timegrain$(month)$([Date]) as period, count(*) as sends\nfrom dbo.demo_sent\ngroup by $c9_sys_timegrain$(month)$([Date])\norder by 1",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "6mq8LaI",
+      "triggerDatasetId": 0
+    }
+  ]
+}

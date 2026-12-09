@@ -1,0 +1,164 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.alignTicks",
+      "value": "true"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[{\"date\":1,\"seconds\":0,\"hours\":0,\"month\":0,\"year\":125,\"timezoneOffset\":0,\"minutes\":0,\"time\":1735689600000,\"day\":3},2941.25]"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.primary.ylabel",
+      "value": "sales"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.sync",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.zIndex",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "sales"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.series.type",
+      "value": "time"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.enabled",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "area"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.useLocalTime",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "period"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.order",
+      "value": "1"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "chart.xaxis.scroll",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "legendAlias",
+      "value": "{}"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jJ8wtii",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:false,highchart-context-menu:true"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "DDG-TEST Data Warehouse",
+      "datasetId": "${ref:dataset:jJ8wtii}",
+      "description": "",
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "period",
+            "fieldType": "com.cloud9.core.DateNTZ",
+            "ntz": true
+          },
+          {
+            "fieldName": "sales",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "jJ8wtii",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "jJ8wtii",
+      "jsonConfig": [],
+      "queryIdentifier": "",
+      "queryStrId": ""
+    }
+  ],
+  "format": 1
+}

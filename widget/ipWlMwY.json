@@ -1,0 +1,54 @@
+{
+  "categoryAssets": [
+    {
+      "categoryIdentifier": "${ref:category:_00001O}",
+      "identifier": "ipWlMwY",
+      "objectType": 2
+    }
+  ],
+  "chartProperties": [
+    {
+      "chartUrl": "ipWlMwY",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "spreadsheet"
+    },
+    {
+      "chartUrl": "ipWlMwY",
+      "dashboardIdentifier": null,
+      "property": "spreadsheet.dataConfigList",
+      "value": "H4sIAAAAAAAAAC2MvQ4CIRCE32VqirtLbGj1CWwJxaprJOHAyKq5I7y7rKGbn2+mojyYpcC6ikQrw+JEQjAoQqL2E0q4RO7JNSfhJLAVN2Ws84ptkcvQYf9LNxksMPNy8Jo+KQ1ASJ/6/v7KO6dz/vZiNsMec3yvik6tNd9+VSDuWJwAAAA="
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "TOKEN Time Grain - Data",
+      "datasetId": "${ref:dataset:yTsz39l}",
+      "description": null,
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "date",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          },
+          {
+            "fieldName": "totalSent",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 24,
+      "url": "ipWlMwY",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}

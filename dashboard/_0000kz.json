@@ -1,0 +1,137 @@
+{
+  "dashboardCharts": [
+    {
+      "chartUrl": "${ref:widget:YjLMtrV}",
+      "col": 13,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 1,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
+      "chartUrl": "${ref:widget:eLFwlFq}",
+      "col": 1,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 25,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
+      "chartUrl": "${ref:widget:hU3zB57}",
+      "col": 1,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 13,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
+      "chartUrl": "${ref:widget:jJ8wtii}",
+      "col": 13,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 13,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
+      "chartUrl": "${ref:widget:sliiDnd}",
+      "col": 1,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 1,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
+      "chartUrl": "${ref:widget:yTsz39l}",
+      "col": 13,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 25,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    }
+  ],
+  "dashboards": [
+    {
+      "dashAccessLevel": 0,
+      "displayOrder": 0,
+      "filterSettings": "{\"state\":\"enable\",\"fields\":false,\"cascadingSuggestions\":\"disable\",\"filteringResult\":false,\"lockFilterSet\":false,\"filterBarPlacement\":\"top\",\"filterBarStyle\":\"compact\",\"dateGrouping\":{\"enabled\":true,\"options\":[\"week\",\"month\",\"quarter\",\"year\"]}}",
+      "identifier": "_0000kz",
+      "jsonConfig": {
+        "excludeExpandedGridFromPdfExport": false,
+        "excludeGridWidgetsFromPdfExport": false,
+        "filters": [
+          {
+            "dateLimit": "",
+            "dateLimitOptions": "",
+            "dynamic": false,
+            "enabled": true,
+            "fieldName": "sales",
+            "fieldType": "java.lang.Double",
+            "inclusiveTime": false,
+            "operator": "Greater than",
+            "plainControlType": "multiple",
+            "transientFilter": false,
+            "type": "java.lang.Double",
+            "values": [],
+            "visible": true
+          }
+        ]
+      },
+      "locked": 0,
+      "name": "DDG-TEST Cross-datasource",
+      "screenAdjust": 1,
+      "screenHeight": 0,
+      "screenWidth": 0,
+      "type": 1,
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}

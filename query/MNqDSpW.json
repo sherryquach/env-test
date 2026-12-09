@@ -1,0 +1,42 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "sliiDnd",
+      "queryStrId": "MNqDSpW"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:1TX1is8}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "DDG-TEST MySQL",
+      "identifier": "sliiDnd",
+      "inUse": true,
+      "jsonConfig": {
+        "datasourceId": "${ref:datasource:1TX1is8}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000
+        },
+        "entityName": "DDG-TEST MySQL",
+        "queryStr": "select $c9_sys_timegrain$(month)$(`date`) as period, count(*) as days\nfrom system_daily\ngroup by 1\norder by 1",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "MNqDSpW",
+      "triggerDatasetId": 0
+    }
+  ]
+}

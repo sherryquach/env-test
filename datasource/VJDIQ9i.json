@@ -1,0 +1,32 @@
+{
+  "datasources": [
+    {
+      "acl": null,
+      "connectSchema": false,
+      "connectorId": 1,
+      "datasource": "mongo",
+      "directQueryOnly": false,
+      "inUse": true,
+      "jsonConfig": {
+        "datasource": "mongo",
+        "dbName": "pos",
+        "dbProperties": "${secret:datasource:VJDIQ9i:dbProperties}",
+        "enableQueryAgent": true,
+        "host": "mongo7",
+        "legacyVersionSupport": false,
+        "name": "Mongo Database - vadmin",
+        "password": "${secret:datasource:VJDIQ9i:password}",
+        "proxy": false,
+        "userId": "mongouser",
+        "writable": false
+      },
+      "name": "Mongo Database - vadmin",
+      "op": 2,
+      "proxy": false,
+      "strId": "VJDIQ9i",
+      "tunnel": false,
+      "writable": false
+    }
+  ],
+  "format": 1
+}

@@ -1,0 +1,170 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.alignTicks",
+      "value": "true"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[\"2025-11-23\",55]"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.primary.ylabel",
+      "value": "days"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.sync",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.zIndex",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "days"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.series.type",
+      "value": "time"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.enabled",
+      "value": "true"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.options",
+      "value": "month,minute"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "area"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.useLocalTime",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "period"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.order",
+      "value": "1"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "chart.xaxis.scroll",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "legendAlias",
+      "value": "{}"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "sliiDnd",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:false,highchart-context-menu:true"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "DDG-TEST MySQL",
+      "datasetId": "${ref:dataset:sliiDnd}",
+      "description": "",
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "days",
+            "fieldType": "java.lang.Long",
+            "ntz": false
+          },
+          {
+            "fieldName": "period",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "sliiDnd",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "sliiDnd",
+      "jsonConfig": [],
+      "queryIdentifier": "",
+      "queryStrId": ""
+    }
+  ],
+  "format": 1
+}

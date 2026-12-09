@@ -1,0 +1,42 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "hU3zB57",
+      "queryStrId": "gN15aju"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:vQ9PY2w}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "DDG-TEST Mongo",
+      "identifier": "hU3zB57",
+      "inUse": true,
+      "jsonConfig": {
+        "datasourceId": "${ref:datasource:vQ9PY2w}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000
+        },
+        "entityName": "DDG-TEST Mongo",
+        "queryStr": "db['sendingActivity'].aggregate([\n  { $group: { _id: { $dateTrunc: { date: \"$date\", unit: \"$c9_sys_timegrain$(month)$\" } }, totalSent: { $sum: \"$sent\" } } },\n  { $sort: { _id: 1 } },\n  { $project: { _id: 0, period: \"$_id\", totalSent: 1 } }\n])",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "gN15aju",
+      "triggerDatasetId": 0
+    }
+  ]
+}

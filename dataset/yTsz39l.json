@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "TOKEN Time Grain",
+      "identifier": "yTsz39l",
+      "injectStreamTime": false,
+      "metaHash": -1701790590,
+      "metadataConfig": "{\"timeGrainDefault\":\"week\",\"fields\":[{\"fieldName\":\"date\",\"fieldType\":\"java.util.Date\",\"ntz\":false},{\"fieldName\":\"totalSent\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:KlaCWUD}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

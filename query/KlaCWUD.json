@@ -1,0 +1,44 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "yTsz39l",
+      "queryStrId": "KlaCWUD"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:vQ9PY2w}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "TOKEN Time Grain",
+      "identifier": "yTsz39l",
+      "inUse": true,
+      "jsonConfig": {
+        "c9QLFilter": "select *",
+        "datasourceId": "${ref:datasource:vQ9PY2w}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "sendingActivity"
+        },
+        "entityName": "TOKEN Time Grain",
+        "queryStr": "db['sendingActivity'].aggregate([\n  {\n    $group: {\n      _id: $c9_sys_timegrain$(week)$(\"$date\"),\n      totalSent: { $sum: \"$sent\" }\n    }\n  },\n  { $sort: { _id: 1 } },\n  { $project: { _id: 0, date: \"$_id\", totalSent: 1 } }\n])",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": false
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "KlaCWUD",
+      "triggerDatasetId": 0
+    }
+  ]
+}

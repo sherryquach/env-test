@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "DDG-TEST Mongo",
+      "identifier": "hU3zB57",
+      "injectStreamTime": false,
+      "metaHash": 1068981938,
+      "metadataConfig": "{\"timeGrainDefault\":\"month\",\"fields\":[{\"fieldName\":\"period\",\"fieldType\":\"java.util.Date\",\"ntz\":false},{\"fieldName\":\"totalSent\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:gN15aju}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

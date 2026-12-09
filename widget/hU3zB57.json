@@ -1,0 +1,170 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.alignTicks",
+      "value": "true"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[1748996,\"Sat Nov 01 00:00:00 UTC 2014\"]"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.primary.ylabel",
+      "value": "totalSent"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.sync",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.zIndex",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "totalSent"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.series.type",
+      "value": "time"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.enabled",
+      "value": "true"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.options",
+      "value": "month,quarter,year,minute,hour,date,week"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "area"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.useLocalTime",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "period"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.order",
+      "value": "1"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "chart.xaxis.scroll",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "legendAlias",
+      "value": "{}"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "hU3zB57",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:false,highchart-context-menu:true"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "DDG-TEST Mongo",
+      "datasetId": "${ref:dataset:hU3zB57}",
+      "description": "",
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "period",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          },
+          {
+            "fieldName": "totalSent",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "hU3zB57",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "hU3zB57",
+      "jsonConfig": [],
+      "queryIdentifier": "",
+      "queryStrId": ""
+    }
+  ],
+  "format": 1
+}

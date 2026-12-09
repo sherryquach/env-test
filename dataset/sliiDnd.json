@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "DDG-TEST MySQL",
+      "identifier": "sliiDnd",
+      "injectStreamTime": false,
+      "metaHash": -472411773,
+      "metadataConfig": "{\"timeGrainDefault\":\"month\",\"fields\":[{\"fieldName\":\"days\",\"fieldType\":\"java.lang.Long\",\"ntz\":false},{\"fieldName\":\"period\",\"fieldType\":\"java.util.Date\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:MNqDSpW}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

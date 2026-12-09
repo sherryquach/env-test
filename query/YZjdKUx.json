@@ -1,0 +1,56 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "dtlI5Vd",
+      "queryStrId": "YZjdKUx"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:VJDIQ9i}",
+      "description": "",
+      "direct": true,
+      "directPush": true,
+      "entityName": "Close Day Test",
+      "identifier": "dtlI5Vd",
+      "inUse": true,
+      "jsonConfig": {
+        "c9QLFilter": "select date_format(CloseDate, \"yyyy-MM-dd\") as Date,\nStore,\nDepartment,\nEmployee as Closer,\nClosePeriod,\ndate_format(CloseTime, \"yyyy-MM-dd'T'HH:mm:ss\") AS Time Closed,\nzCounter,\nTransCount as #Trans,\nround(NetSales,2) as NetSales, \nround(Voids,2) as Voids,\nround(Discounts,2) as Discounts,\nround(GrossSales,2) as GrossSales,\nround(Taxes,2) as Taxes,\nround(GrossSales+Taxes,2) as GrossSales+Taxes,\nround(zTotal,2) as zTotal\nwhere Store is not null",
+        "datasourceId": "${ref:datasource:VJDIQ9i}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "T_CLOSE_DAY"
+        },
+        "entityName": "Close Day Test",
+        "joinC9QLFilter": "select *\nappend\nselect distinct '---' as Store,\n'---' as Department,\n'---' as Closer,\n'---' as ClosePeriod,\n'---' as Time Closed,\n'---' as zCounter,\n'---' as #Trans,\n'---' as NetSales,\n'---' as Voids,\n'---' as Discounts,\n'---' as GrossSales,\n'---' as Taxes,\n'---' as GrossSales+Taxes,\n'---' as zTotal\nappend\nselect 'Close Day Total' as Store,\n' ' as Department,\n' ' as Closer,\n' ' as ClosePeriod,\n' ' as Time Closed,\nsum(zCounter) as zCounter,\nsum(#Trans) as #Trans,\nsum(NetSales) as NetSales,\nsum(Voids) as Voids,\nsum(Discounts) as Discounts,\nsum(GrossSales) as GrossSales,\nsum(Taxes) as Taxes,\nsum(GrossSales+Taxes) as GrossSales+Taxes,\nsum(zTotal) as zTotal\n",
+        "joinQueries": [
+          {
+            "c9QLFilter": "select distinct '' as Store\nappend\nselect distinct 'ADJUSTMENTS MADE:' as Store,\n'Closed Under Terminal' as Department,\n'Adj Type' as Closer,\n'Closed Under Period' as ClosePeriod,\n'Original Close Period' as Time Closed\nappend\nselect\ndate_format(CloseDate, \"yyyy-MM-dd\") as Date,\nStore,\nTerminal as Department,\nAdjType as Closer,\ndate_format(CloseDate, \"yyyy-MM-dd'T'HH:mm:ss\") AS ClosePeriod,\ndate_format(str_to_date(originalCloseDayId, \"yyyyMMdd\"), \"yyyy-MM-dd'T'HH:mm:ss\") AS Time Closed,\nTrans as #Trans,\nround(NetSales,2) as NetSales,\nround(Voids,2) as Voids,\nround(Discounts,2) as Discounts,\nround(GrossSales,2) as GrossSales,\nround(Taxes,2) as Taxes,\nround(GrossSales+Taxes,2) as GrossSales+Taxes\norder by Date, Time Closed",
+            "datasourceId": "${ref:datasource:VJDIQ9i}",
+            "discovery": {
+              "limit": 10000
+            },
+            "queryStr": "db['T_TRANS'].aggregate([\n\t{$match:\n\t\t{$and :[\n          {$or: [\n            {$and:[\n\t\t\t{\"closeDayId\" :  { \n           \t  $gte: $c9_closeDayStart$($c9_yesterday-100y)$[CloseDay]${date|yyyyMMdd|from}$,\n  \t\t\t  $lte: $c9_closeDayEnd$($c9_yesterday)$[CloseDay]${date|yyyyMMdd|to}$\n\t\t\t}},\n            {\"originalCloseDayId\": {$lt: $c9_closeDayStart$($c9_yesterday)$[CloseDay]${date|yyyyMMdd|from}$}}\n\n              ]},\n  \t\t\t{\"originalCloseDayId\" :  { \n           \t  $gte: $c9_closeDayStart$($c9_yesterday-100y)$[CloseDay]${date|yyyyMMdd|from}$,\n  \t\t\t  $lte: $c9_closeDayEnd$($c9_yesterday)$[CloseDay]${date|yyyyMMdd|to}$\n\t\t\t}}]},\n            {\"specialUseMode\" : $c9_specialUseMode$(1)$},\n            $c9_storeFilters$()$      \n      \t\t$c9_posEmpFilters$()$\n      \t\t$c9_termFilters$()$\n      \t\t$c9_shiftIdFilter$()$\n            $c9_sectionFilters$()$                  \n\t\t]}\n    },\n\t{$addFields: {closeDayDate: {$add: [{$dateFromString: {dateString: {$toString: \"$closeDayId\"}, format: \"%Y%m%d\", timezone: \"America/New_York\"}}, 43200000]}}},\n\t{ $unwind: \"$transList\"},\n    { $group: {\n        \"_id\" : {storeId: \"$storeId\", closeTermId: \"$closeTermId\", CloseDate: $c9_sys_timegrain$(date)$(\"$closeDayDate\"), originalCloseDayId: \"$originalCloseDayId\"},\n        \"Terminal\": {$first: \"$closeTermName\"},\n        \"NetSales\": {$sum: \"$transList.calc.netSales\"},   \n        \"Voids\": {$sum: \"$transList.calc.voids\"},      \n        \"Discounts\": {$sum: \"$transList.calc.salesDsct\"},         \n        \"Taxes\": {$sum: \"$transList.calc.taxTotal\"},\n        \"Trans\": {$sum: 1}\n    }},\n  \t{$lookup: {\n       from: \"S_STORES\",\n       localField: \"_id.storeId\",\n       foreignField: \"_id\",\n       as: \"StoreJoin\"\n     }},\n  { $project: {\n     \"_id\": 0,\n     Store: {$arrayElemAt: [\"$StoreJoin.storeName\",0]},\n     Terminal: 1,\n     CloseDate: \"$_id.CloseDate\",\n     originalCloseDayId: {$toString: \"$_id.originalCloseDayId\"},\n     AdjType: {$cond: {if: {$eq: [\"$_id.originalCloseDayId\", $c9_closeDayStart$($c9_yesterday$)$[CloseDay]${date|yyyyMMdd|from}$]}, then: \"Excluded\", else: \"Included\"}},\n     NetSales: 1,\n     Voids: 1,\n     Discounts: 1,\n     Taxes: 1,\n     Trans: 1,\n     GrossSales: {$add: [\"$NetSales\", \"$Voids\"]},\n     \"GrossSales+Taxes\": {$add: [\"$NetSales\", \"$Voids\", \"$Taxes\"]}\n  }}\n                        \n])",
+            "visual": false
+          }
+        ],
+        "queryStr": "db['T_CLOSE_DAY'].aggregate([\n\t{$match: \n\t\t{$and :[\n\t\t\t{\"closeDayId\" :  { \n           \t  $gte: $c9_closeDayStart$($c9_yesterday-100y)$[CloseDay]${date|yyyyMMdd|from}$,\n  \t\t\t  $lte: $c9_closeDayEnd$($c9_yesterday)$[CloseDay]${date|yyyyMMdd|to}$\n\t\t\t}}, \n            $c9_storeFilters$()$      \n      \t\t$c9_posEmpFilters$()$\n      \t\t$c9_termFilters$()$\n      \t\t$c9_shiftIdFilter$()$\n            $c9_sectionFilters$()$          \n\t\t]}\n\t},\n   {$sort: {closeDayId: 1}},\n   {$addFields: {closeDayDate: {$add: [{$dateFromString: {dateString: {$toString: \"$closeDayId\"}, format: \"%Y%m%d\", timezone: \"America/New_York\"}}, 43200000]}}},\n   { $group: {\n        \"_id\" : {departmentId: \"$departmentId\", storeId: \"$storeId\", CloseDate: $c9_sys_timegrain$(date)$(\"$closeDayDate\")},\n      \t\"CloseTime\": { $max: \"$createTime\" },\n      \t\"PeriodStart\": {$min: \"$startPeriod\"},\n        \"PeriodEnd\": {$max: \"$startPeriod\"},\n        \"Store\": {$first: \"$Store\"},\n        \"Department\": {$first: \"$Department\"},\n        \"Employee\": {$first: \"$creator.name\"},\n        \"zCounter\": {$last: \"$zCounter\"},\n        \"NetSales\": {$sum: \"$NetSales\"},\n        \"Taxes\": {$sum: \"$Taxes\"},\n        \"Voids\": {$sum: \"$Voids\"},\n        \"Discounts\": {$sum: \"$Discounts\"},\n        \"TransCount\": {$sum: \"$TransCount\"},\n        \"zTotal\": {$last: \"$zTotal\"},\n   }},\n  {$project: {\n     _id: 0,\n     Store: 1,\n     Department: 1,\n     Employee: 1,\n     CloseTime: 1,\n     CloseDate: \"$_id.CloseDate\",\n     ClosePeriod: {$concat: [ {$dateToString: {format: \"%m/%d-%H:%M\", date: \"$PeriodStart\"}}, \" to \", {$dateToString: {format: \"%m/%d-%H:%M\", date: {$dateAdd: {startDate: \"$PeriodEnd\", unit: \"day\", amount: 1}}}} ]},\n     zCounter: 1,\n     GrossSales:  {$add: [\"$NetSales\", \"$Voids\", \"$Discounts\"]},\n     NetSales: 1,\n     Voids: 1,\n     Discounts: 1,\n     Taxes: 1,\n     TransCount: 1,\n     zTotal: 1\n  }},\n  {$sort: {CloseDate: 1}}\n  ])",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": false
+      },
+      "op": 2,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "YZjdKUx",
+      "triggerDatasetId": 0
+    }
+  ]
+}

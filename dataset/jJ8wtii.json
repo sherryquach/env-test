@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "DDG-TEST Data Warehouse",
+      "identifier": "jJ8wtii",
+      "injectStreamTime": false,
+      "metaHash": 1727331455,
+      "metadataConfig": "{\"timeGrainDefault\":\"month\",\"fields\":[{\"fieldName\":\"period\",\"fieldType\":\"com.cloud9.core.DateNTZ\",\"ntz\":true},{\"fieldName\":\"sales\",\"fieldType\":\"java.lang.Double\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:ghkZvii}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

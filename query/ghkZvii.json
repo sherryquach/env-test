@@ -1,0 +1,53 @@
+{
+  "dataConfigs": [
+    {
+      "datasetIdentifier": "${ref:dataset:4Vwq3nq}",
+      "queryIdentifier": "jJ8wtii",
+      "queryStrId": "ghkZvii"
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "jJ8wtii",
+      "queryStrId": "ghkZvii"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:CmeR9b}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "DDG-TEST Data Warehouse",
+      "identifier": "jJ8wtii",
+      "inUse": true,
+      "jsonConfig": {
+        "c9ExportDataset": "${ref:dataset:4Vwq3nq}",
+        "c9ExportEntityName": "SALES - Cached",
+        "c9ExportIdentifier": "4Vwq3nq",
+        "datasourceId": "${ref:datasource:CmeR9b}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "${ref:dataset:4Vwq3nq}"
+        },
+        "entityName": "DDG-TEST Data Warehouse",
+        "queryStr": "select $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ) as period, sum(ITEM_PRICE) as sales\ngroup by $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ)\norder by period",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "ghkZvii",
+      "triggerDatasetId": 0
+    }
+  ]
+}

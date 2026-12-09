@@ -1,0 +1,43 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "eLFwlFq",
+      "queryStrId": "UJFG1jm"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:anyp5W}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "DDG-TEST SQL Server via Cloud9QL",
+      "identifier": "eLFwlFq",
+      "inUse": true,
+      "jsonConfig": {
+        "c9QLFilter": "select $c9_sys_timegrain$(month)$(d) as period, count(*) as sends\ngroup by $c9_sys_timegrain$(month)$(d)\norder by period",
+        "datasourceId": "${ref:datasource:anyp5W}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000
+        },
+        "entityName": "DDG-TEST SQL Server via Cloud9QL",
+        "queryStr": "select [Date] as d from dbo.demo_sent",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "UJFG1jm",
+      "triggerDatasetId": 0
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[\"59915 - THC - Resolute Baptist Hospital, Cafe\",\"59915-Cafe\",\"system system\",\"10/09-20:00 to 10/10-20:00\",\"2026-10-11T11:00:24\",1006,39,177.67,0,0,177.67,14.04,191.71,390085.07]"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.timeGrain.enabled",
+      "value": "true"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "datagrid2"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.aggregation.header",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.autofit",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.collapsible",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.#Trans.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.ClosePeriod.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Closer.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Department.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Discounts.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.GrossSales+Taxes.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.GrossSales.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.NetSales.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Store.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Taxes.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Time Closed.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Voids.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.textwrap",
+      "value": "Store||Department||ClosePeriod||Time Closed||GrossSales+Taxes||Closer"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.zCounter.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.column.zTotal.widthPerc",
+      "value": "0.07142857142857144"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.columnLines",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.columnWidths",
+      "value": "[0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145,0.07142857142857145]"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.disableClickToSort",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.hideGroupingColumn",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.sort.columnName",
+      "value": "Department"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid.sort.type",
+      "value": "asc"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid2.default.cellWrap",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid2.default.headerWrap",
+      "value": "true"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid2.merge_cells",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid2.pagination.computeTotalCount",
+      "value": "true"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "grid2.pagination.navigationMode",
+      "value": "scroll"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "scale",
+      "value": "false"
+    },
+    {
+      "chartUrl": "dtlI5Vd",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:true,highchart-context-menu:true"
+    }
+  ],
+  "chartQueries": [
+    {
+      "chartUrl": "dtlI5Vd",
+      "queryStr": "select *, ~Date"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "Close Day Test",
+      "datasetId": "${ref:dataset:dtlI5Vd}",
+      "description": "",
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "#Trans",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "ClosePeriod",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Closer",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Department",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Discounts",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "GrossSales",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "GrossSales+Taxes",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "NetSales",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "Store",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Taxes",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "Time Closed",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Voids",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          },
+          {
+            "fieldName": "zCounter",
+            "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "zTotal",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 1,
+      "type": 21,
+      "url": "dtlI5Vd",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "dtlI5Vd",
+      "jsonConfig": [],
+      "queryIdentifier": "",
+      "queryStrId": ""
+    }
+  ],
+  "format": 1
+}
