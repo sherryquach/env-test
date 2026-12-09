@@ -182,7 +182,7 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "item_name",
+            "fieldName": "'item_name'",
             "fieldType": "java.lang.String",
             "ntz": false
           },

@@ -50,12 +50,14 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "datetime",
-            "fieldType": "java.util.Date"
+            "fieldName": "'datetime'",
+            "fieldType": "java.lang.String",
+            "ntz": false
           },
           {
             "fieldName": "total_revenue",
-            "fieldType": "java.lang.Double"
+            "fieldType": "java.lang.Double",
+            "ntz": false
           }
         ]
       },

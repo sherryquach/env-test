@@ -1,0 +1,19 @@
+{
+  "dashboards": [
+    {
+      "dashAccessLevel": 0,
+      "displayOrder": 0,
+      "filterSettings": null,
+      "identifier": "whDeOUq",
+      "jsonConfig": null,
+      "locked": 0,
+      "name": "Playground",
+      "screenAdjust": 1,
+      "screenHeight": 1169,
+      "screenWidth": 1800,
+      "type": 1,
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}
