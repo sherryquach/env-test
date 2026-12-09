@@ -38,6 +38,7 @@
         },
         "entityName": "DDG-TEST Data Warehouse",
         "queryStr": "select $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ) as period, sum(ITEM_PRICE) as sales\ngroup by $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ)\norder by period",
+        "tableName": "${ref:dataset:4Vwq3nq}",
         "triggerOnAny": false,
         "triggered": false,
         "visual": true
