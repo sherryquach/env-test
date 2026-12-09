@@ -146,8 +146,8 @@
         "fields": [
           {
             "fieldName": "ORDER_DATE_NTZ",
-            "fieldType": "com.cloud9.core.DateNTZ",
-            "ntz": true
+            "fieldType": "java.util.Date",
+            "ntz": false
           },
           {
             "fieldName": "Sum of ITEM_PRICE",

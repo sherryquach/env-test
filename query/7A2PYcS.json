@@ -36,7 +36,7 @@
         "tableName": "${ref:dataset:jORcJID}",
         "triggered": false
       },
-      "op": 1,
+      "op": 4,
       "scheduled": 0,
       "storeConfig": null,
       "storeDatasourceId": 0,

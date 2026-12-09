@@ -37,7 +37,7 @@
         "tableName": "${ref:dataset:Ovpww0}",
         "triggered": false
       },
-      "op": 1,
+      "op": 4,
       "scheduled": 0,
       "storeConfig": null,
       "storeDatasourceId": 0,

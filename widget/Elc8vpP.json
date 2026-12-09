@@ -249,6 +249,11 @@
             "ntz": false
           },
           {
+            "fieldName": "id",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
             "fieldName": "Likelihood Of Payment",
             "fieldType": "java.lang.String",
             "ntz": false
@@ -276,6 +281,21 @@
           {
             "fieldName": "Prompt",
             "fieldType": "java.lang.Integer",
+            "ntz": false
+          },
+          {
+            "fieldName": "source",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "sourceFile",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "sports_statistics",
+            "fieldType": "java.util.Map",
             "ntz": false
           },
           {

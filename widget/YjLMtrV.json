@@ -63,7 +63,7 @@
         "fields": [
           {
             "fieldName": "period",
-            "fieldType": "java.util.Date",
+            "fieldType": "java.lang.Integer",
             "ntz": false
           },
           {
