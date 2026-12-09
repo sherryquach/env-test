@@ -38,13 +38,13 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "revenue",
-            "fieldType": "java.lang.Double",
+            "fieldName": "'sales_category'",
+            "fieldType": "java.lang.String",
             "ntz": false
           },
           {
-            "fieldName": "sales_category",
-            "fieldType": "java.lang.String",
+            "fieldName": "revenue",
+            "fieldType": "java.lang.Double",
             "ntz": false
           }
         ]
