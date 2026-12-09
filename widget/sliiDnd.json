@@ -10,7 +10,7 @@
       "chartUrl": "sliiDnd",
       "dashboardIdentifier": null,
       "property": "chart.firstRow",
-      "value": "[\"2025-11-23\",55]"
+      "value": "[1,36]"
     },
     {
       "chartUrl": "sliiDnd",
@@ -64,7 +64,7 @@
       "chartUrl": "sliiDnd",
       "dashboardIdentifier": null,
       "property": "chart.type",
-      "value": "area"
+      "value": "bar"
     },
     {
       "chartUrl": "sliiDnd",
