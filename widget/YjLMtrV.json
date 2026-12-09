@@ -22,6 +22,42 @@
     {
       "chartUrl": "YjLMtrV",
       "dashboardIdentifier": null,
+      "property": "chart.alignTicks",
+      "value": "true"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[1,270]"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.primary.ylabel",
+      "value": "sends"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.sync",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.zIndex",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
       "property": "chart.series.data",
       "value": "sends"
     },
@@ -35,7 +71,25 @@
       "chartUrl": "YjLMtrV",
       "dashboardIdentifier": null,
       "property": "chart.type",
-      "value": "area"
+      "value": "column"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.useLocalTime",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
     },
     {
       "chartUrl": "YjLMtrV",
@@ -48,6 +102,36 @@
       "dashboardIdentifier": null,
       "property": "chart.xAxis.order",
       "value": "1"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "chart.xaxis.scroll",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "legendAlias",
+      "value": "{}"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "YjLMtrV",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:false,highchart-context-menu:true"
     }
   ],
   "charts": [
@@ -56,7 +140,7 @@
       "category": null,
       "chartName": "DDG-TEST SQL Server",
       "datasetId": "${ref:dataset:YjLMtrV}",
-      "description": null,
+      "description": "",
       "drilldown": 1,
       "filterSettings": null,
       "jsonConfig": {
@@ -78,6 +162,15 @@
       "type": 1,
       "url": "YjLMtrV",
       "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "YjLMtrV",
+      "jsonConfig": [],
+      "queryIdentifier": "",
+      "queryStrId": ""
     }
   ],
   "format": 1
