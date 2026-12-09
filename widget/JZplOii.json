@@ -1,0 +1,28 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "JZplOii",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "textBase"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "q12321421",
+      "datasetId": "${ref:dataset:_HMRrSki}",
+      "description": null,
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": null,
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 18,
+      "url": "JZplOii",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}

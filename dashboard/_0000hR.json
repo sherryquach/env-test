@@ -1,6 +1,22 @@
 {
   "dashboardCharts": [
     {
+      "chartUrl": "${ref:widget:JZplOii}",
+      "col": 1,
+      "dashboardIdentifier": "_0000hR",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 23,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
       "chartUrl": "${ref:widget:SKeB1j}",
       "col": 1,
       "dashboardIdentifier": "_0000hR",
