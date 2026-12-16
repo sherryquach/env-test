@@ -10,6 +10,12 @@
     {
       "chartUrl": "ipWlMwY",
       "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[14238075,\"Sun Nov 30 05:00:00 UTC 2014\"]"
+    },
+    {
+      "chartUrl": "ipWlMwY",
+      "dashboardIdentifier": null,
       "property": "chart.type",
       "value": "spreadsheet"
     },
@@ -17,7 +23,13 @@
       "chartUrl": "ipWlMwY",
       "dashboardIdentifier": null,
       "property": "spreadsheet.dataConfigList",
-      "value": "H4sIAAAAAAAAAC2MvQ4CIRCE32VqirtLbGj1CWwJxaprJOHAyKq5I7y7rKGbn2+mojyYpcC6ikQrw+JEQjAoQqL2E0q4RO7JNSfhJLAVN2Ws84ptkcvQYf9LNxksMPNy8Jo+KQ1ASJ/6/v7KO6dz/vZiNsMec3yvik6tNd9+VSDuWJwAAAA="
+      "value": "H4sIAAAAAAAAAI2ROw7CMAxA7+LZA/kUpK5wAhirDgGCqJSmiKQgWuXuxPQz0BaxRHaeY9kvLbir1t5BmrVgVakhhZ3yChCcV57SR+GKo9Hx5lRZr62HtIUz1aRZJlAiCM5ExIC2NuZz5JgxTBAYl5xNECckRWTTZxI3HRN8wgSuByZnYEKTzPdMFntKWmCRiY59kZzkvIwmaxQXzRjelO1Dr0haVHW5V422++oZAcM+3VamLql0FULAUf2BPoP/L18szs5/7DyomtO47P+PrUPIwxvUp4uRUgIAAA=="
+    },
+    {
+      "chartUrl": "ipWlMwY",
+      "dashboardIdentifier": null,
+      "property": "spreadsheet.selectedSheet",
+      "value": "Sheet2"
     }
   ],
   "charts": [

@@ -49,6 +49,22 @@
       "width": 0
     },
     {
+      "chartUrl": "${ref:widget:ipWlMwY}",
+      "col": 1,
+      "dashboardIdentifier": "_0000kz",
+      "grain": 1,
+      "height": 0,
+      "origScreenHeight": 0,
+      "origScreenWidth": 0,
+      "row": 37,
+      "screenposX": 0,
+      "screenposY": 0,
+      "sizeX": 12,
+      "sizeY": 12,
+      "sizeYOriginal": 0,
+      "width": 0
+    },
+    {
       "chartUrl": "${ref:widget:jJ8wtii}",
       "col": 13,
       "dashboardIdentifier": "_0000kz",

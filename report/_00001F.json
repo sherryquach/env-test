@@ -15,20 +15,21 @@
         "dashboards": [
           {
             "exportInsights": false,
+            "exportPPT": false,
             "exportRecommendations": false,
             "id": "${ref:dashboard:_0000hM}"
           }
         ],
         "reportContainsWidgetExport": false,
-        "sendTo": [
-          "sherry@knowi.com"
-        ],
         "skipReportIfAttachmentsAreBlank": false,
         "subject": "Sales Analysis Dashboard - Weekly Report"
       },
-      "status": 1,
+      "status": 6,
       "subject": "Sales Analysis Dashboard - Weekly Report",
-      "text": "Your weekly Sales Analysis Dashboard report is attached. Please see below for AI-powered insights and recommendations based on your latest data."
+      "text": [
+        "Your weekly Sales Analysis Dashboard report is attached. Please see below for AI-powered insights and recommendations based on your latest data.",
+        "{Unsubscribe}"
+      ]
     }
   ],
   "format": 1
