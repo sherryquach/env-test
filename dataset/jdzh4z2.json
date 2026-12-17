@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "Stock",
+      "identifier": "jdzh4z2",
+      "injectStreamTime": false,
+      "metaHash": -1349489301,
+      "metadataConfig": "{\"fields\":[{\"fieldName\":\"as_of\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"city\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"depot\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"erp_plant_code\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"id\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"in_transit_units\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"market\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"on_hand_units\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"planned_production_units\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"safety_stock_units\",\"fieldType\":\"java.lang.Integer\",\"ntz\":false},{\"fieldName\":\"sku\",\"fieldType\":\"java.lang.String\",\"ntz\":false},{\"fieldName\":\"_stream_time\",\"fieldType\":\"java.util.Date\",\"ntz\":false}]}",
+      "mongoConnectUri": "provisioned",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

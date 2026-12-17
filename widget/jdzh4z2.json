@@ -1,0 +1,225 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.alignTicks",
+      "value": "true"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.firstRow",
+      "value": "[165547,\"Türkiye\",\"Istanbul\"]"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.primary.ylabel",
+      "value": "Sum of on_hand_units"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.quickpickers",
+      "value": "0"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.sync",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.secondary.zIndex",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "Sum of on_hand_units"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "column"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.useLocalTime",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.wBorderVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.wTitleVisibility",
+      "value": "inherit_from_dash"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "city"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.subGroup",
+      "value": "market"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "chart.xaxis.scroll",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "grid.column.Sum of on_hand_units.widthPerc",
+      "value": "0.3333333333333333"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "grid.column.city.widthPerc",
+      "value": "0.3333333333333333"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "grid.column.market.widthPerc",
+      "value": "0.3333333333333333"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "grid.columnWidths",
+      "value": "[]"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "legendAlias",
+      "value": "{}"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "loadUponPrompt",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "repeatableWidget.showRepeatingPanel",
+      "value": "false"
+    },
+    {
+      "chartUrl": "jdzh4z2",
+      "dashboardIdentifier": null,
+      "property": "widgetDisplayOptions",
+      "value": "w-export-to-excel:true,highchart-context-menu:true"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "Stock",
+      "datasetId": "${ref:dataset:jdzh4z2}",
+      "description": "",
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "city",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "market",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "Sum of on_hand_units",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "jdzh4z2",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": [
+        "select SUM('on_hand_units') as 'Sum of on_hand_units',",
+        "  'market', 'city'",
+        "group by 'market', 'city'"
+      ],
+      "chartUrl": "jdzh4z2",
+      "jsonConfig": [
+        {
+          "dimensions": [
+            {
+              "customized": false,
+              "fieldName": "market",
+              "fieldType": "java.lang.String",
+              "label": "market"
+            },
+            {
+              "customized": false,
+              "fieldName": "city",
+              "fieldType": "java.lang.String",
+              "label": "city"
+            }
+          ],
+          "limit": 0,
+          "metrics": [
+            {
+              "customized": false,
+              "fieldName": "on_hand_units",
+              "fieldType": "java.lang.Integer",
+              "label": "Sum of on_hand_units",
+              "operation": "SUM",
+              "operationStr": "sum"
+            },
+            {
+              "customized": false,
+              "fieldName": "market",
+              "fieldType": "java.lang.String",
+              "label": "market"
+            },
+            {
+              "customized": false,
+              "fieldName": "city",
+              "fieldType": "java.lang.String",
+              "label": "city"
+            }
+          ]
+        }
+      ],
+      "queryIdentifier": "",
+      "queryStrId": ""
+    }
+  ],
+  "format": 1
+}

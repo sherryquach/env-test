@@ -1,0 +1,47 @@
+{
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "jdzh4z2",
+      "queryStrId": "HLg7Xrx"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:TgipXB}",
+      "description": null,
+      "direct": false,
+      "directPush": true,
+      "entityName": "Stock",
+      "identifier": "jdzh4z2",
+      "inUse": true,
+      "jsonConfig": {
+        "c9QLFilter": "select *",
+        "datasourceId": "${ref:datasource:TgipXB}",
+        "direct": false,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "depot_stock_positions"
+        },
+        "entityName": "Stock",
+        "overrideVals": {
+          "replaceAll": true
+        },
+        "queryStr": "db['depot_stock_positions'].find().limit(10000)",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": true
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "HLg7Xrx",
+      "triggerDatasetId": 0
+    }
+  ]
+}
