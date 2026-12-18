@@ -10,7 +10,7 @@
       "chartUrl": "OfLcR8G",
       "dashboardIdentifier": null,
       "property": "chart.firstRow",
-      "value": "[\"WEAPONS\",\"Thu Jan 08 08:02:00 UTC 2026\",\"26-001057\",\"82ND AV & INTERNATIONAL BLVD\",\"Oakland\",\"Thu Jan 08 00:00:00 UTC 2026\",\"37.75541\",\"-122.1792\",\"Thu Jan 01 00:00:00 UTC 2026\",\"Thu Jan 01 00:00:00 UTC 2026\",\"Jan-26\",\"2026\",[\"ADW NOT F/ARM:PO/FIRE:GBI\",\"POSS STOLEN VEH/VES/ETC\",\"CARRY LOADED FIREARM ON/IN PERSON/VEH: PUBLIC PLACE\",\"FELON/ADDICT/POSSESS/OWN/ETC FIREARM\"],\"WEAPONS\",\"33X\"]"
+      "value": "[\"GRAND THEFT\",\"Thu Jan 08 03:00:00 UTC 2026\",\"26-900448\",\"4400 ARCADIA AV\",\"Oakland\",\"Thu Jan 08 00:00:00 UTC 2026\",\"37.8122\",\"-122.20583\",\"Thu Jan 01 00:00:00 UTC 2026\",\"Thu Jan 01 00:00:00 UTC 2026\",\"Jan-26\",\"2026\",[\"GRAND THEFT\"],\"GRAND THEFT\",\"22X\"]"
     },
     {
       "chartUrl": "OfLcR8G",
@@ -178,7 +178,7 @@
       "chartUrl": "OfLcR8G",
       "dashboardIdentifier": null,
       "property": "recommendation.widgets",
-      "value": "228"
+      "value": "228,1884"
     },
     {
       "chartUrl": "OfLcR8G",
