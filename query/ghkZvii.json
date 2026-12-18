@@ -20,7 +20,7 @@
     {
       "cacheDuration": 0,
       "datasourceId": "${ref:datasource:CmeR9b}",
-      "description": null,
+      "description": "",
       "direct": true,
       "directPush": true,
       "entityName": "DDG-TEST Data Warehouse",
@@ -37,12 +37,12 @@
           "tableName": "${ref:dataset:4Vwq3nq}"
         },
         "entityName": "DDG-TEST Data Warehouse",
-        "queryStr": "select $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ) as period, sum(ITEM_PRICE) as sales\ngroup by $c9_sys_timegrain$(month)$(ORDER_DATE_NTZ)\norder by period",
+        "queryStr": "select $c9_sys_timegrain$(month)$(datetime) as period, sum(line_total) as sales\ngroup by $c9_sys_timegrain$(month)$(datetime)\norder by period",
         "triggerOnAny": false,
         "triggered": false,
-        "visual": true
+        "visual": false
       },
-      "op": 4,
+      "op": 2,
       "scheduled": 0,
       "storeConfig": null,
       "storeDatasourceId": 0,

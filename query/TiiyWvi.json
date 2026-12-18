@@ -1,32 +1,49 @@
 {
+  "dataConfigs": [
+    {
+      "datasetIdentifier": "${ref:dataset:hoKvma}",
+      "queryIdentifier": "4Vwq3nq",
+      "queryStrId": "TiiyWvi"
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "4Vwq3nq",
+      "queryStrId": "TiiyWvi"
+    }
+  ],
   "format": 1,
   "queries": [
     {
       "cacheDuration": 0,
-      "datasourceId": "${ref:datasource:DY6Qg2F}",
-      "description": null,
+      "datasourceId": "${ref:datasource:CmeR9b}",
+      "description": "",
       "direct": false,
       "directPush": true,
       "entityName": "SALES - Cached",
       "identifier": "4Vwq3nq",
       "inUse": true,
       "jsonConfig": {
-        "datasourceId": "${ref:datasource:DY6Qg2F}",
+        "c9ExportDataset": "${ref:dataset:hoKvma}",
+        "c9ExportEntityName": "Sales",
+        "c9ExportIdentifier": "hoKvma",
+        "datasourceId": "${ref:datasource:CmeR9b}",
         "direct": false,
         "discovery": {
           "limit": 10000,
-          "tableName": [
-            "SALES"
-          ]
+          "tableName": "${ref:dataset:hoKvma}"
         },
         "entityName": "SALES - Cached",
         "overrideVals": {
           "replaceAll": true
         },
-        "queryStr": "select\n  *\nfrom\n  \"SALES\"",
+        "queryStr": "select *\nlimit 10000",
         "triggerOnAny": false,
         "triggered": false,
-        "visual": false
+        "visual": true
       },
       "op": 4,
       "scheduled": 0,

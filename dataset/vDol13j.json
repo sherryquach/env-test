@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "agenticDefault": false,
+      "bypassOverrideLimit": false,
+      "dataExpirationDate": null,
+      "datasetName": "direct against KDW",
+      "identifier": "vDol13j",
+      "injectStreamTime": false,
+      "metaHash": -558344345,
+      "metadataConfig": "{\"timeGrainDefault\":\"week\",\"fields\":[{\"fieldName\":\"date\",\"fieldType\":\"java.util.Date\",\"ntz\":false},{\"fieldName\":\"total\",\"fieldType\":\"java.lang.Double\",\"ntz\":false}]}",
+      "mongoConnectUri": "c9Query/${ref:query:E6aeIu2}",
+      "nlpBotEnabled": true,
+      "nlpConfig": null,
+      "nlpEnabled": true,
+      "nlpIndexInterval": 360,
+      "refreshMeta": false,
+      "synonymHash": 0,
+      "timeZone": null
+    }
+  ],
+  "format": 1
+}

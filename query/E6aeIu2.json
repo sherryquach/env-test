@@ -1,0 +1,53 @@
+{
+  "dataConfigs": [
+    {
+      "datasetIdentifier": "${ref:dataset:erd9lAM}",
+      "queryIdentifier": "vDol13j",
+      "queryStrId": "E6aeIu2"
+    }
+  ],
+  "discoveryConfigs": [
+    {
+      "c9Query": "",
+      "chartUrl": "",
+      "jsonConfig": [],
+      "queryIdentifier": "vDol13j",
+      "queryStrId": "E6aeIu2"
+    }
+  ],
+  "format": 1,
+  "queries": [
+    {
+      "cacheDuration": 0,
+      "datasourceId": "${ref:datasource:CmeR9b}",
+      "description": null,
+      "direct": true,
+      "directPush": true,
+      "entityName": "direct against KDW",
+      "identifier": "vDol13j",
+      "inUse": true,
+      "jsonConfig": {
+        "c9ExportDataset": "${ref:dataset:erd9lAM}",
+        "c9ExportEntityName": "RUN ONCE",
+        "c9ExportIdentifier": "erd9lAM",
+        "datasourceId": "${ref:datasource:CmeR9b}",
+        "direct": true,
+        "discovery": {
+          "limit": 10000,
+          "tableName": "${ref:dataset:erd9lAM}"
+        },
+        "entityName": "direct against KDW",
+        "queryStr": "select $c9_sys_timegrain$(week)$(date) as date, sum(sent) as total\ngroup by $c9_sys_timegrain$(week)$(date)\nlimit 10000",
+        "triggerOnAny": false,
+        "triggered": false,
+        "visual": false
+      },
+      "op": 4,
+      "scheduled": 0,
+      "storeConfig": null,
+      "storeDatasourceId": 0,
+      "strId": "E6aeIu2",
+      "triggerDatasetId": 0
+    }
+  ]
+}

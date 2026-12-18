@@ -134,8 +134,8 @@
         "fields": [
           {
             "fieldName": "period",
-            "fieldType": "com.cloud9.core.DateNTZ",
-            "ntz": true
+            "fieldType": "java.util.Date",
+            "ntz": false
           },
           {
             "fieldName": "sales",

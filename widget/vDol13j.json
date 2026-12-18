@@ -1,0 +1,65 @@
+{
+  "chartProperties": [
+    {
+      "chartUrl": "vDol13j",
+      "dashboardIdentifier": null,
+      "property": "chart.series.data",
+      "value": "total"
+    },
+    {
+      "chartUrl": "vDol13j",
+      "dashboardIdentifier": null,
+      "property": "chart.series.type",
+      "value": "time"
+    },
+    {
+      "chartUrl": "vDol13j",
+      "dashboardIdentifier": null,
+      "property": "chart.type",
+      "value": "area"
+    },
+    {
+      "chartUrl": "vDol13j",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.column",
+      "value": "date"
+    },
+    {
+      "chartUrl": "vDol13j",
+      "dashboardIdentifier": null,
+      "property": "chart.xAxis.order",
+      "value": "1"
+    }
+  ],
+  "charts": [
+    {
+      "access": 0,
+      "category": null,
+      "chartName": "direct against KDW",
+      "datasetId": "${ref:dataset:vDol13j}",
+      "description": null,
+      "drilldown": 0,
+      "filterSettings": null,
+      "jsonConfig": {
+        "fields": [
+          {
+            "fieldName": "date",
+            "fieldType": "java.util.Date",
+            "ntz": false
+          },
+          {
+            "fieldName": "total",
+            "fieldType": "java.lang.Double",
+            "ntz": false
+          }
+        ]
+      },
+      "liveRefresh": -1,
+      "query": 0,
+      "type": 1,
+      "url": "vDol13j",
+      "urlShareWhitelistDomain": null
+    }
+  ],
+  "format": 1
+}
