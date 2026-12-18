@@ -38,6 +38,7 @@
         },
         "entityName": "direct against KDW",
         "queryStr": "select $c9_sys_timegrain$(week)$(date) as date, sum(sent) as total\ngroup by $c9_sys_timegrain$(week)$(date)\nlimit 10000",
+        "tableName": "${ref:dataset:erd9lAM}",
         "triggerOnAny": false,
         "triggered": false,
         "visual": false
